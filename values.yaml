@@ -19,7 +19,7 @@ commonAnnotations: {}
 # ------------------------------------------------------------------------------
 image:
   repository: quay.io/rhn-support-gong/gatus
-  tag: 1.0.5
+  tag: 1.0.6
   pullPolicy: IfNotPresent
 
 imagePullSecrets: []
@@ -221,7 +221,7 @@ gatus:
 # The static `gatus.endpoints` list above is then effectively replaced at
 # runtime — disable it or leave it as a seed list for the first boot.
 # ------------------------------------------------------------------------------
-discovery:
+discovery: # <-- do not use
   enabled: false   # Set to true to activate the auto-discovery CronJob
 
   # Skip x509 TLS verification for all discovered endpoints
